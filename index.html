@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senior Full-Stack Engineer | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">&lt;Prabhat/&gt;</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="about" class="hero">
+    <div class="hero-content">
+      <span class="badge">Available for Hire</span>
+      <h1>Architecting Scalable Web Applications</h1>
+      <p>Senior Full-Stack Engineer specializing in React, Node.js, Serverless Architectures, and Gemini AI Integrations.</p>
+      <div class="cta-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <button id="open-chat-btn" class="btn secondary">Ask AI Assistant</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AI Assistant Integration</h3>
+        <p>A Vercel-hosted serverless pipeline using Node.js ES Modules and Google Gemini API for context-aware responses.</p>
+        <span class="tech-tag">Vercel</span> <span class="tech-tag">Gemini API</span> <span class="tech-tag">Node.js</span>
+      </div>
+      <div class="card">
+        <h3>Cloud E-Commerce Platform</h3>
+        <p>Distributed microservices web application built with Next.js, GraphQL, and serverless edge functions.</p>
+        <span class="tech-tag">Next.js</span> <span class="tech-tag">GraphQL</span> <span class="tech-tag">Tailwind</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2>Skills & Mastery</h2>
+    <div class="skills-wrapper">
+      <span class="skill-pill">JavaScript (ESNext)</span>
+      <span class="skill-pill">TypeScript</span>
+      <span class="skill-pill">Node.js</span>
+      <span class="skill-pill">React</span>
+      <span class="skill-pill">Vercel / Serverless</span>
+      <span class="skill-pill">REST & GraphQL APIs</span>
+      <span class="skill-pill">LLM Prompting & Integration</span>
+    </div>
+  </section>
+
+  <!-- Contact & Socials -->
+  <section id="contact" class="section">
+    <h2>Get In Touch</h2>
+    <p>Interested in collaborating or discussing web architectures?</p>
+    <div class="socials">
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:engineer@example.com">Email Me</a>
+    </div>
+  </section>
+
+  <!-- Floating Chatbot Toggle Button -->
+  <button id="chatbot-toggle" aria-label="Toggle Chatbot">💬</button>
+
+  <!-- Chatbot Container -->
+  <div id="chat-modal" class="chat-modal hidden">
+    <div class="chat-header">
+      <div class="chat-title">
+        <span class="online-indicator"></span>
+        Portfolio AI Assistant
+      </div>
+      <button id="close-chat-btn" aria-label="Close Chat">&times;</button>
+    </div>
+    
+    <div id="chat-messages" class="chat-messages">
+      <div class="message bot">
+        Hello! I am the portfolio AI. Ask me anything about skills, projects, or experience!
+      </div>
+    </div>
+
+    <form id="chat-form" class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Ask something..." required autocomplete="off">
+      <button type="submit" id="chat-submit-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
